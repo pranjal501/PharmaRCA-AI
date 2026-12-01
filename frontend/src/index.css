@@ -1,0 +1,51 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    font-family: "Inter", system-ui, -apple-system, sans-serif;
+    background-color: #F8FAFC;
+    color: #0F172A;
+  }
+}
+
+@keyframes cobaltPulse {
+  0% {
+    box-shadow: 0 0 0 0 rgba(14, 165, 233, 0.38);
+    border-color: #0EA5E9;
+    background-color: rgba(224, 242, 254, 0.9);
+  }
+  55% {
+    box-shadow: 0 0 0 6px rgba(14, 165, 233, 0.14);
+    border-color: #38BDF8;
+    background-color: rgba(224, 242, 254, 0.45);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(14, 165, 233, 0);
+    border-color: #E2E8F0;
+    background-color: #FFFFFF;
+  }
+}
+
+.ai-populate-pulse {
+  animation: cobaltPulse 1.2s ease-out forwards;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F1F5F9;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #CBD5E1;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94A3B8;
+}

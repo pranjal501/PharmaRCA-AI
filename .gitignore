@@ -1,0 +1,10 @@
+.env
+*.db
+node_modules/
+frontend/dist/
+backend/venv/
+venv/
+.venv/
+__pycache__/
+.gemini/
+.antigravity/
